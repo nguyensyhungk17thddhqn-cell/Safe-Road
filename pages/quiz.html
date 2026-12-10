@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trắc nghiệm | SAFE ROAD</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="../index.html" class="logo">
+                SAFE<span>ROAD</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="../index.html">Trang chủ</a>
+                <a href="knowledge.html">Kiến thức</a>
+                <a href="skills.html">Kỹ năng</a>
+                <a href="alerts.html">Cảnh báo</a>
+                <a href="quiz.html" class="active">Trắc nghiệm</a>
+                <a href="library.html">Thư viện</a>
+                <a href="contact.html">Liên hệ</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- NOI DUNG CHINH -->
+    <main class="container quiz-container">
+
+        <section class="page-intro">
+            <h2>KIỂM TRA KIẾN THỨC AN TOÀN GIAO THÔNG</h2>
+            <p>
+                Thử sức với 15 câu hỏi để kiểm tra kiến thức
+                và kỹ năng tham gia giao thông an toàn.
+            </p>
+        </section>
+
+        <section class="quiz-info">
+            <h3>THỬ THÁCH KIẾN THỨC GIAO THÔNG</h3>
+            <p> Tổng số câu hỏi: 15 câu.</p>
+            <p>Mỗi câu có 4 phương án lựa chọn A, B, C, D.</p>
+            <p>Mỗi câu trả lời đúng được tính 1 điểm.</p>
+        </section>
+
+        
+<form id="quizForm">
+    <!-- THANH TIEN TRINH -->
+<div class="quiz-progress">
+    <div class="progress-header">
+        <h3>Tiến độ làm bài</h3>
+        <span id="progressText">Đã trả lời: 0/15 câu</span>
+    </div>
+
+    <div class="progress-track">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+</div>
+<!-- BANG DIEU HUONG CAU HOI -->
+<div class="quiz-navigation">
+    <h3>Danh sách câu hỏi</h3>
+
+    <p class="quiz-navigation-note">
+        Nhấn vào số câu hỏi để chuyển đến câu tương ứng.
+    </p>
+
+    <div class="quiz-navigation-list" id="quizNavigation">
+    </div>
+
+    <div class="quiz-navigation-legend">
+        <span><i class="legend-answered"></i> Đã trả lời</span>
+        <span><i class="legend-unanswered"></i> Chưa trả lời</span>
+    </div>
+</div>
+<!-- DONG HO DEM NGUOC -->
+<div class="quiz-timer" id="quizTimer">
+    <span class="timer-label">Thời gian còn lại</span>
+    <span class="timer-display" id="timerDisplay">15:00</span>
+</div>
+
+    <!-- NHÓM 1: NHẬN BIẾT BIỂN BÁO -->
+
+    <h2 class="quiz-section-title">PHẦN 1: NHẬN BIẾT BIỂN BÁO GIAO THÔNG</h2>
+
+    <div class="quiz-question" data-answer="B"
+         data-explanation="Biển báo cấm thường có dạng hình tròn, viền đỏ, nền trắng.">
+        <h3>Câu 1. Biển báo cấm thường có đặc điểm nào?</h3>
+        <div class="question-image">
+    <img src="../assets/images/sign-01.jpg"
+         alt="Biển báo cấm">
+</div>
+        <label><input type="radio" name="q1" value="A"> A. Hình tam giác, nền vàng</label>
+        <label><input type="radio" name="q1" value="B"> B. Hình tròn, viền đỏ</label>
+        <label><input type="radio" name="q1" value="C"> C. Hình vuông, nền xanh</label>
+        <label><input type="radio" name="q1" value="D"> D. Hình chữ nhật, nền trắng</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="A"
+         data-explanation="Biển cảnh báo nguy hiểm thường có dạng tam giác, viền đỏ, nền vàng.">
+        <h3>Câu 2. Biển báo nguy hiểm thường có hình dạng nào?</h3>
+        <div class="question-image">
+    <img src="../assets/images/sign-02.jpg"
+         alt="Biển báo nguy hiểm">
+</div>
+        <label><input type="radio" name="q2" value="A"> A. Hình tam giác, viền đỏ</label>
+        <label><input type="radio" name="q2" value="B"> B. Hình tròn, nền xanh</label>
+        <label><input type="radio" name="q2" value="C"> C. Hình vuông, nền trắng</label>
+        <label><input type="radio" name="q2" value="D"> D. Hình chữ nhật, nền đỏ</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="D"
+         data-explanation="Biển hiệu lệnh thường có dạng hình tròn, nền xanh lam.">
+        <h3>Câu 3. Biển báo nào ở trên cho phép giới hạn tốc độ là 50 km/h?</h3>
+        <div class="question-image">
+    <img src="../assets/images/sign-03.jpg"
+         alt="Biển báo giới hạn tốc độ ">
+</div>
+        <label><input type="radio" name="q3" value="A"> A. Hình 1</label>
+        <label><input type="radio" name="q3" value="B"> B. Hình 2</label>
+        <label><input type="radio" name="q3" value="C"> C. Hình 3</label>
+        <label><input type="radio" name="q3" value="D"> D. Hình 4</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="D"
+         data-explanation="Biển STOP yêu cầu người điều khiển phương tiện dừng lại theo quy định.">
+        <h3>Câu 4. Biển báo STOP có ý nghĩa gì?</h3>
+        <div class="question-image">
+    <img src="../assets/images/sign-04.jpg"
+         alt="Biển báo STOP">
+</div>
+        <label><input type="radio" name="q4" value="A"> A. Được phép tăng tốc</label>
+        <label><input type="radio" name="q4" value="B"> B. Được phép quay đầu</label>
+        <label><input type="radio" name="q4" value="C"> C. Chỉ đường đi thẳng</label>
+        <label><input type="radio" name="q4" value="D"> D. Dừng lại</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="B"
+         data-explanation="Biển báo đường dành cho người đi bộ qua đường cảnh báo hoặc chỉ dẫn vị trí người đi bộ qua đường tùy loại biển.">
+        <h3>Câu 5. Khi gặp khu vực có biển báo người đi bộ qua đường, bạn nên làm gì?</h3>
+        <div class="question-image">
+    <img src="../assets/images/sign-05.jpg"
+         alt="Biển báo người đi bộ qua đường">
+</div>
+        <label><input type="radio" name="q5" value="A"> A. Tăng tốc để đi nhanh qua</label>
+        <label><input type="radio" name="q5" value="B"> B. Giảm tốc độ và chú ý nhường người đi bộ</label>
+        <label><input type="radio" name="q5" value="C"> C. Bấm còi liên tục</label>
+        <label><input type="radio" name="q5" value="D"> D. Đi sang làn ngược chiều</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <!-- NHÓM 2: KIẾN THỨC CƠ BẢN -->
+
+    <h2 class="quiz-section-title">PHẦN 2: KIẾN THỨC AN TOÀN GIAO THÔNG</h2>
+
+    <div class="quiz-question" data-answer="A"
+         data-explanation="Đèn đỏ yêu cầu người tham gia giao thông dừng lại theo quy định.">
+        <h3>Câu 6. Khi đèn tín hiệu giao thông chuyển sang màu đỏ, bạn phải làm gì?</h3>
+        <label><input type="radio" name="q6" value="A"> A. Dừng lại</label>
+        <label><input type="radio" name="q6" value="B"> B. Tăng tốc</label>
+        <label><input type="radio" name="q6" value="C"> C. Đi tiếp nếu đường vắng</label>
+        <label><input type="radio" name="q6" value="D"> D. Bấm còi rồi đi</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="C"
+         data-explanation="Người đi mô tô, xe gắn máy cần đội mũ bảo hiểm và cài quai đúng quy cách.">
+        <h3>Câu 7. Khi tham gia giao thông bằng xe máy, người điều khiển cần làm gì?</h3>
+        <label><input type="radio" name="q7" value="A"> A. Chỉ đội mũ khi đi xa</label>
+        <label><input type="radio" name="q7" value="B"> B. Đội mũ nhưng không cần cài quai</label>
+        <label><input type="radio" name="q7" value="C"> C. Đội mũ bảo hiểm và cài quai đúng cách</label>
+        <label><input type="radio" name="q7" value="D"> D. Không cần đội mũ khi đi chậm</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="B"
+         data-explanation="Đi đúng phần đường, làn đường giúp hạn chế xung đột và nguy cơ va chạm.">
+        <h3>Câu 8. Vì sao cần đi đúng làn đường?</h3>
+        <label><input type="radio" name="q8" value="A"> A. Để dễ vượt các phương tiện khác</label>
+        <label><input type="radio" name="q8" value="B"> B. Để bảo đảm trật tự và an toàn giao thông</label>
+        <label><input type="radio" name="q8" value="C"> C. Để có thể đi nhanh hơn</label>
+        <label><input type="radio" name="q8" value="D"> D. Để tránh phải quan sát đường</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="D"
+         data-explanation="Giữ khoảng cách phù hợp giúp người lái có đủ thời gian phản ứng khi phương tiện phía trước giảm tốc hoặc dừng lại.">
+        <h3>Câu 9. Giữ khoảng cách an toàn với xe phía trước có tác dụng gì?</h3>
+        <label><input type="radio" name="q9" value="A"> A. Giúp tiết kiệm thời gian</label>
+        <label><input type="radio" name="q9" value="B"> B. Giúp dễ vượt xe</label>
+        <label><input type="radio" name="q9" value="C"> C. Giúp đi nhanh hơn</label>
+        <label><input type="radio" name="q9" value="D"> D. Có thêm thời gian xử lý tình huống</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="A"
+         data-explanation="Sử dụng điện thoại khi đang điều khiển phương tiện làm mất tập trung và tăng nguy cơ tai nạn.">
+        <h3>Câu 10. Hành vi nào sau đây không an toàn khi điều khiển phương tiện?</h3>
+        <label><input type="radio" name="q10" value="A"> A. Sử dụng điện thoại khi đang lái xe</label>
+        <label><input type="radio" name="q10" value="B"> B. Quan sát gương chiếu hậu</label>
+        <label><input type="radio" name="q10" value="C"> C. Tuân thủ tín hiệu giao thông</label>
+        <label><input type="radio" name="q10" value="D"> D. Giảm tốc độ khi cần thiết</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <!-- NHÓM 3: TÌNH HUỐNG THỰC TẾ -->
+
+    <h2 class="quiz-section-title">PHẦN 3: XỬ LÝ TÌNH HUỐNG GIAO THÔNG</h2>
+
+    <div class="quiz-question" data-answer="C"
+         data-explanation="Khi trời mưa, cần giảm tốc độ, giữ khoảng cách và tránh phanh gấp.">
+        <h3>Câu 11. Khi di chuyển trên đường trời mưa, bạn nên làm gì?</h3>
+        <label><input type="radio" name="q11" value="A"> A. Tăng tốc để nhanh về nhà</label>
+        <label><input type="radio" name="q11" value="B"> B. Phanh gấp thường xuyên</label>
+        <label><input type="radio" name="q11" value="C"> C. Giảm tốc độ và giữ khoảng cách an toàn</label>
+        <label><input type="radio" name="q11" value="D"> D. Đi sát xe phía trước</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="B"
+         data-explanation="Người điều khiển cần giảm tốc độ, quan sát và nhường người đi bộ tại nơi dành cho người đi bộ qua đường.">
+        <h3>Câu 12. Khi thấy người đi bộ đang qua đường tại vạch kẻ đường, bạn nên làm gì?</h3>
+        <label><input type="radio" name="q12" value="A"> A. Bấm còi để người đi bộ tránh đường</label>
+        <label><input type="radio" name="q12" value="B"> B. Giảm tốc độ và nhường đường</label>
+        <label><input type="radio" name="q12" value="C"> C. Tăng tốc vượt qua</label>
+        <label><input type="radio" name="q12" value="D"> D. Lách qua phía trước người đi bộ</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="D"
+         data-explanation="Cần chủ động nhường đường cho xe ưu tiên theo quy định và hướng dẫn giao thông.">
+        <h3>Câu 13. Khi nghe tín hiệu của xe cứu thương đang làm nhiệm vụ, bạn nên làm gì?</h3>
+        <label><input type="radio" name="q13" value="A"> A. Đi theo phía sau xe cứu thương</label>
+        <label><input type="radio" name="q13" value="B"> B. Tăng tốc để đi trước</label>
+        <label><input type="radio" name="q13" value="C"> C. Dừng xe ngay giữa đường</label>
+        <label><input type="radio" name="q13" value="D"> D. Quan sát và nhường đường an toàn</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="A"
+         data-explanation="Cần giảm tốc độ, giữ khoảng cách và chủ động phanh an toàn khi xe phía trước giảm tốc đột ngột.">
+        <h3>Câu 14. Xe phía trước bất ngờ giảm tốc độ, bạn nên làm gì?</h3>
+        <label><input type="radio" name="q14" value="A"> A. Giảm tốc độ và giữ khoảng cách an toàn</label>
+        <label><input type="radio" name="q14" value="B"> B. Tăng tốc vượt ngay</label>
+        <label><input type="radio" name="q14" value="C"> C. Bấm còi liên tục</label>
+        <label><input type="radio" name="q14" value="D"> D. Đánh lái đột ngột</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="C"
+         data-explanation="Khi đến giao lộ, cần giảm tốc độ, quan sát và tuân thủ đèn tín hiệu, biển báo cùng quy tắc nhường đường.">
+        <h3>Câu 15. Khi đến giao lộ không có đèn tín hiệu, bạn cần làm gì?</h3>
+        <label><input type="radio" name="q15" value="A"> A. Tăng tốc đi qua trước</label>
+        <label><input type="radio" name="q15" value="B"> B. Đi theo xe phía trước mà không cần quan sát</label>
+        <label><input type="radio" name="q15" value="C"> C. Giảm tốc độ, quan sát và nhường đường theo quy định</label>
+        <label><input type="radio" name="q15" value="D"> D. Bấm còi rồi đi thẳng</label>
+        <div class="quiz-explanation"></div>
+    </div>
+
+    <div class="quiz-actions">
+        <button type="submit" class="quiz-submit">NỘP BÀI</button>
+        <button type="button" class="quiz-retry" id="retryQuiz">LÀM LẠI</button>
+    </div>
+
+    <div class="quiz-result" id="quizResult"></div>
+
+</form>
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 SAFE ROAD - An toàn hôm nay, hạnh phúc ngày mai.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
+<script src="../js/main.js"></script>
